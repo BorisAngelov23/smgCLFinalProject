@@ -1,4 +1,4 @@
-.jumbotron {
+.jumbotron-homepage {
     background-image: url("https://wallpaperaccess.com/full/1348845.png");
     background-size: cover;
     background-position: center;
@@ -12,4 +12,10 @@
 div {
     color: #FFFFFF;
     text-align: center;
+}
+
+.container {
+  justify-content: center;
+  align-items: center;
+  /*height: 100vh; !* Adjust the height as needed *!*/
 }
